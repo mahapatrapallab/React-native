@@ -1,0 +1,21 @@
+export const UFonts={
+        'U-thin':require('@/assets/fonts/Urbanist/Urbanist-Thin.ttf'),
+        'U-thin-italic':require('@/assets/fonts/Urbanist/Urbanist-ThinItalic.ttf'),
+        'U-extra-light':require('@/assets/fonts/Urbanist/Urbanist-ExtraLight.ttf'),
+        'U-extra-light-italic':require('@/assets/fonts/Urbanist/Urbanist-ExtraLightItalic.ttf'),
+        'U-light':require('@/assets/fonts/Urbanist/Urbanist-Light.ttf'),
+        'U-light-italic':require('@/assets/fonts/Urbanist/Urbanist-LightItalic.ttf'),
+        'U-regular':require('@/assets/fonts/Urbanist/Urbanist-Regular.ttf'),
+        'U-regular-italic':require('@/assets/fonts/Urbanist/Urbanist-Italic.ttf'),
+        'U-medium':require('@/assets/fonts/Urbanist/Urbanist-Medium.ttf'),
+        'U-medium-italic':require('@/assets/fonts/Urbanist/Urbanist-MediumItalic.ttf'),
+        'U-semi-bold':require('@/assets/fonts/Urbanist/Urbanist-SemiBold.ttf'),
+        'U-semi-bold-italic':require('@/assets/fonts/Urbanist/Urbanist-SemiBoldItalic.ttf'),
+        'U-bold':require('@/assets/fonts/Urbanist/Urbanist-Bold.ttf'),
+        'U-bold-italic':require('@/assets/fonts/Urbanist/Urbanist-BoldItalic.ttf'),
+        'U-extra-bold':require('@/assets/fonts/Urbanist/Urbanist-ExtraBold.ttf'),
+        'U-extra-bold-italic':require('@/assets/fonts/Urbanist/Urbanist-ExtraBoldItalic.ttf'),
+        'U-boldest':require('@/assets/fonts/Urbanist/Urbanist-Black.ttf'),
+        'U-boldest-italic':require('@/assets/fonts/Urbanist/Urbanist-BlackItalic.ttf'),
+    }
+
